@@ -11,6 +11,7 @@ import PrivacyPolicy from './pages/PrivacyPolicy'
 import TermsOfService from './pages/TermsOfService'
 import AuthCallback from './pages/AuthCallback'
 import ProfilePage from './pages/ProfilePage'
+import SwipePage from './pages/SwipePage'
 
 function App() {
   return (
@@ -47,6 +48,12 @@ function App() {
         <Route path="/profile" element={
   <ProtectedRoute>
     <ProfilePage />
+  </ProtectedRoute>
+} />
+
+<Route path="/swipe" element={
+  <ProtectedRoute>
+    <SwipePage />
   </ProtectedRoute>
 } />
       </Routes>
