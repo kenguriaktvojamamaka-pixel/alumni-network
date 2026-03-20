@@ -146,7 +146,7 @@ function DirectoryPage() {
     <Layout>
   <div >
     
-    <h1 className="text-4xl font-bold text-center mb-4 text-blue-600">
+    <h1 className="text-4xl font-bold text-center mb-4 text-green-600">
       Alumni Directory
     </h1>
       
@@ -204,7 +204,7 @@ function DirectoryPage() {
 
       <div className="max-w-7xl mx-auto mb-4">
         <p className="text-gray-600">
-          Showing <span className="font-bold text-blue-600">{filteredAlumni.length}</span> of {alumniData.length} alumni
+          Showing <span className="font-bold text-green-600">{filteredAlumni.length}</span> of {alumniData.length} alumni
         </p>
       </div>
 
